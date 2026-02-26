@@ -1,29 +1,38 @@
 {
   "expo": {
-    "name": "study-vault",
+    "name": "StudyVault",
     "slug": "study-vault",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#F5F6FA"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.studyvault.app"
     },
     "android": {
+      "package": "com.studyvault.app",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "monochromeImage": "./assets/android-icon-monochrome.png",
+        "backgroundColor": "#EEF2FF"
       }
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": ["expo-sqlite", "expo-sharing"],
+    "extra": {
+      "eas": {
+        "projectId": "1cf330bc-4842-4ae0-b42f-8e5863765b54"
+      }
     }
   }
 }
